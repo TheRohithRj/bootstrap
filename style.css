@@ -1,0 +1,123 @@
+html {
+    scroll-behavior: smooth;
+  }
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Josefin Sans", sans-serif;
+
+}
+:root{
+    --brown:rgb(230, 222, 196);
+}
+.nav-item i{
+    color: grey;
+    font-size: 30px;
+}
+.nav-item button{
+    background-color: var(--brown);
+}
+.nav-item button:hover{
+    border: 2px solid var(--brown);
+    background-color: transparent;
+    color: var(--brown);
+}
+
+#main{
+    background-image: url(./images/spacejoy-RqO6kwm4tZY-unsplash.jpg);
+    max-width: 100%;
+    height: auto;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#sample{
+    background-color: rgba(0, 0, 0, 0.383);
+    height: 100vh;
+}
+
+.welcome{
+    padding-top: 18%;
+    padding-left: 15%;
+}
+.welcome h1{
+    font-size: 100px;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;   
+}
+.welcome h3{
+    color: white;
+}
+
+
+
+
+#work{
+    background-image: url(./images/hand-painted-watercolor-background.jpg);
+       
+    background-size: cover;
+ 
+   
+}
+
+
+#hh{
+background-color: var(--brown);
+}
+#hh:hover{
+    border: 2px solid var(--brown);
+    background-color: transparent;
+    color: var(--brown);
+}
+
+
+
+@media(max-width:600px){
+    .nav-item i{
+        display: none;
+    }
+    .welcome{
+        font-size:60px;
+    }
+}
+
+ .imgdiv{
+    border: 3px var(--brown) solid;
+    width: 100%;
+    padding-left: 5%;
+    padding-top: 6%;
+    height:500px;
+}
+
+.head{
+    height: 5px;
+    width: 60%;
+    background-color: var(--brown);
+    margin:12px 0;
+}
+
+.para{
+    text-align: justify;
+    padding-right: 30px;
+    font-weight: 700;
+    line-height: 30px;
+}
+.img1{
+    position: relative;
+}
+.content{
+    background-color: #0e0e0e8f;
+    color: aliceblue;
+    position: absolute;
+    bottom: 0;
+    
+}
+h2{
+    font-family: "Bebas Neue", sans-serif;
+
+}
+
+
+
